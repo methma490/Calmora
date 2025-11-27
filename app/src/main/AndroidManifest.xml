@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.calmora">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.StudyMate.Dark">
+
+        <!-- Splash Screen -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.StudyMate.Dark">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Onboarding -->
+        <activity
+            android:name=".On1Activity"
+            android:exported="true"
+            android:theme="@style/Theme.StudyMate.Dark" />
+        <activity
+            android:name=".On2Activity"
+            android:exported="true"
+            android:theme="@style/Theme.StudyMate.Dark" />
+        <activity
+            android:name=".On3Activity"
+            android:exported="true"
+            android:theme="@style/Theme.StudyMate.Dark" />
+
+        <!-- Login -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true"
+            android:theme="@style/Theme.StudyMate.Dark" />
+
+
+
+        <!-- Main App -->
+        <activity
+            android:name=".HomeActivity"
+            android:exported="true"
+            android:theme="@style/Theme.StudyMate.Dark" />
+
+        <activity
+            android:name=".SubjectsActivity"
+            android:exported="true"
+            android:theme="@style/Theme.StudyMate.Dark" />
+
+        <activity
+            android:name=".TimerActivity"
+            android:exported="true"
+            android:theme="@style/Theme.StudyMate.Dark"
+            android:parentActivityName=".SubjectsActivity"/>
+
+        <activity
+            android:name=".CalendarActivity"
+            android:exported="true"
+            android:theme="@style/Theme.StudyMate.Dark"
+            android:parentActivityName=".HomeActivity"/>
+
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="true"
+            android:theme="@style/Theme.StudyMate.Dark"
+            android:parentActivityName=".HomeActivity" />
+
+
+
+    </application>
+
+</manifest>

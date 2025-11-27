@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">StudyMate</string>
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+    <string name="get_started">Get Started</string>
+    <string name="tagline">Learn • Track • Succeed</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="no_account">Don’t have an account? Sign Up</string>
+    <string name="hello_name">Hello, Student 👋</string>
+    <string name="my_subjects">My Subjects</string>
+    <string name="my_tasks">To-Do / Tasks</string>
+    <string name="progress">Progress</string>
+    <string name="goals">Goals</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_subjects">Subjects</string>
+    <string name="nav_profile">Profile</string>
+    <string name="title_subjects">My Subjects</string>
+    <string name="view_notes">View Notes</string>
+    <string name="add_task">Add Task</string>
+    <string name="title_profile">Your Profile</string>
+    <string name="completed">Completed</string>
+    <string name="hours_studied">Hours Studied</string>
+    <string name="goals_achieved">Goals Achieved</string>
+    <string name="settings">Settings</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="save_task">Save Task</string>
+
+
+    <!-- Add these to your existing strings.xml -->
+
+    <!-- Onboarding Strings -->
+    <string name="welcome_title">Welcome to StudyPal</string>
+    <string name="welcome_description">Your personal learning companion that helps you organize studies, track progress, and achieve your academic goals with ease.</string>
+
+    <string name="organize_title">Stay Organized</string>
+    <string name="organize_description">Create and manage your subjects, schedule tasks, and never miss important deadlines. Keep everything in one place.</string>
+
+    <string name="excel_title">Ready to Excel!</string>
+    <string name="excel_description">Track your progress, celebrate achievements, and reach your academic goals with powerful analytics and insights.</string>
+
+    <!-- Navigation -->
+    <string name="back">Back</string>
+    <string name="back_button">Back</string>
+
+
+    <!-- Features -->
+    <string name="feature_organize">Organize subjects and materials</string>
+    <string name="feature_track">Track your learning progress</string>
+    <string name="feature_excel">Achieve academic excellence</string>
+
+    <string name="smart_scheduling">Smart Scheduling</string>
+    <string name="smart_scheduling_desc">Plan your study time</string>
+    <string name="subject_manager">Subject Manager</string>
+    <string name="subject_manager_desc">Organize materials</string>
+
+    <!-- Stats -->
+    <string name="success_rate">Success Rate</string>
+    <string name="students">Students</string>
+    <string name="rating">Rating</string>
+
+    <!-- Quote -->
+    <string name="motivational_quote">"The journey of a thousand miles begins with one step."</string>
+    <string name="sign_out">sign_out</string>
+    <string name="sign_in_to_continue_your_learning_journey">Sign in to continue your learning journey</string>
+    <string name="todo">TODO</string>
+    <string name="or">OR</string>
+    <string name="don_t_have_an_account">Don\'t have an account?</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="getstarted">Get Started</string>
+    <string name="home">Home</string>
+    <string name="subjects">Subjects</string>
+    <string name="profile">Profile</string>
+    <string name="signout">sign out</string>
+    <string name="set_and_achieve_goals">Set and achieve goals</string>
+
+</resources>
